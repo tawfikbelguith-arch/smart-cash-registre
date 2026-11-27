@@ -3,13 +3,12 @@
 # ============================================
 
 [build]
-  command = "cd frontend && npm install && npm run build"
+  command = "cd frontend && npm ci --include=dev && npm run build"
   functions = "netlify/functions"
   publish = "frontend/dist"
 
 [build.environment]
   NODE_VERSION = "18"
-  NODE_ENV = "production"
 
 # Single Page Application routing
 [[redirects]]
