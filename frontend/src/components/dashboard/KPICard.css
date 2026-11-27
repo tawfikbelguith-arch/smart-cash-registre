@@ -1,0 +1,49 @@
+/* frontend/src/components/dashboard/KPICard.css */
+
+.kpi-card {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  border-left: 4px solid;
+}
+
+.kpi-card h3 {
+  font-size: 14px;
+  margin: 8px 0;
+  color: #6b7280;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.kpi-icon {
+  font-size: 32px;
+  display: block;
+  margin-bottom: 8px;
+}
+
+.kpi-value {
+  font-size: 28px;
+  font-weight: 700;
+  margin: 0;
+}
+
+.kpi-primary {
+  border-left-color: #3b82f6;
+}
+
+.kpi-success {
+  border-left-color: #10b981;
+}
+
+.kpi-warning {
+  border-left-color: #f59e0b;
+}
+
+.kpi-error {
+  border-left-color: #ef4444;
+}
+
+.kpi-info {
+  border-left-color: #06b6d4;
+}

@@ -1,0 +1,65 @@
+/* frontend/src/components/dashboard/AlertsWidget.css */
+
+.alerts-widget {
+  background: white;
+  padding: 24px;
+  border-radius: 8px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.alerts-widget h2 {
+  margin-bottom: 16px;
+}
+
+.no-alerts {
+  padding: 24px;
+  text-align: center;
+  color: #10b981;
+  font-weight: 600;
+  background: #f0fdf4;
+  border-radius: 6px;
+}
+
+.alert {
+  display: flex;
+  gap: 12px;
+  padding: 16px;
+  border-radius: 6px;
+  margin-bottom: 12px;
+  border-left: 4px solid;
+}
+
+.alert:last-child {
+  margin-bottom: 0;
+}
+
+.alert.alert-warning {
+  background: #fffbeb;
+  border-left-color: #f59e0b;
+}
+
+.alert.alert-danger {
+  background: #fef2f2;
+  border-left-color: #ef4444;
+}
+
+.alert .icon {
+  font-size: 24px;
+  line-height: 1;
+}
+
+.alert .content {
+  flex: 1;
+}
+
+.alert strong {
+  display: block;
+  color: #1f2937;
+  margin-bottom: 4px;
+}
+
+.alert p {
+  margin: 0;
+  font-size: 13px;
+  color: #6b7280;
+}

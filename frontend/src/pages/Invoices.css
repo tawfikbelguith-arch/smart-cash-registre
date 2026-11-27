@@ -1,0 +1,105 @@
+/* frontend/src/pages/Invoices.css */
+
+.invoices-page {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.upload-section {
+  background: white;
+  padding: 24px;
+  border-radius: 8px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.upload-form {
+  display: flex;
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.upload-form input[type="file"] {
+  flex: 1;
+  padding: 10px 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+}
+
+.upload-form button {
+  padding: 10px 20px;
+  background: #3b82f6;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.upload-form button:hover:not(:disabled) {
+  background: #1d4ed8;
+}
+
+.invoices-list {
+  background: white;
+  padding: 24px;
+  border-radius: 8px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.invoice-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 16px;
+  margin-top: 16px;
+}
+
+.invoice-card {
+  border: 1px solid #e5e7eb;
+  padding: 16px;
+  border-radius: 6px;
+  transition: box-shadow 0.2s;
+}
+
+.invoice-card:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.invoice-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.invoice-header h3 {
+  margin: 0;
+  font-size: 16px;
+}
+
+.status {
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.status.validee {
+  background: #d1fae5;
+  color: #065f46;
+}
+
+.status.en_attente {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.invoice-card p {
+  margin: 8px 0;
+  font-size: 14px;
+  color: #6b7280;
+}
+
+.invoice-card p strong {
+  color: #374151;
+}

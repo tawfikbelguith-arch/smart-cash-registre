@@ -1,0 +1,50 @@
+/* frontend/src/components/layout/Header.css */
+
+.header {
+  background: white;
+  border-bottom: 1px solid #e5e7eb;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  padding: 0 24px;
+  height: 64px;
+  display: flex;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.header-content {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-weight: 700;
+  font-size: 20px;
+  color: #1f2937;
+}
+
+.logo-icon {
+  font-size: 32px;
+}
+
+.header-info {
+  display: flex;
+  gap: 24px;
+  align-items: center;
+  font-size: 14px;
+  color: #6b7280;
+}
+
+.user::before {
+  content: '👤 ';
+}
+
+.date::before {
+  content: '📅 ';
+}

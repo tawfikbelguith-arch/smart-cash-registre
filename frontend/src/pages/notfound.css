@@ -1,0 +1,26 @@
+/* frontend/src/pages/NotFound.css */
+
+.not-found {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 400px;
+  gap: 16px;
+}
+
+.not-found h1 {
+  font-size: 72px;
+  margin: 0;
+  color: #3b82f6;
+}
+
+.not-found p {
+  font-size: 20px;
+  color: #6b7280;
+  margin: 0;
+}
+
+.link {
+  margin-top: 16px;
+}
